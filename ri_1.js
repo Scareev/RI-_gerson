@@ -26,7 +26,7 @@ const personagem_1 = new Personagem("Peter Parker", "Homem Aranha", "Teia", "", 
 const personagem_2 = new Personagem("Tony Stark", "Homem de Ferro", "Raio Laser", "", 70, 70, 70);
 const personagem_3 = new Personagem("Bruce Banner", "Hulk", "Socão", "", 30, 90, 70);
 const personagem_4 = new Personagem("THANOS", "", "Manopla do INFINITO", "", 70, 100, 70);
-// const personagem_5 = new Personagem("Tungsênio Garcia", "", "", "", 100, 100, 100);
+// const personagem_5 = new Personagem("Tungsênio Garcia", "", "", "", 100, 100, 90);
 
 
 const personagens = [personagem_1, personagem_2, personagem_3, personagem_4];
